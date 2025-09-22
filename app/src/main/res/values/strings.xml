@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">phodaproject</string>
+    <string name="today_date_format">00월 00일</string>
+</resources>

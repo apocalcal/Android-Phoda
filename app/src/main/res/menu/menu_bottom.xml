@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/tab_diary"
+        android:enabled="true"
+        android:fontFamily="@font/nanumbarunpenregular"
+        android:icon="@drawable/book"
+        android:title="DIARY"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/tab_write"
+        android:fontFamily="@font/nanumbarunpenregular"
+        android:icon="@drawable/pencil"
+        android:title="WRITE"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/tab_todo"
+        android:fontFamily="@font/nanumbarunpenregular"
+        android:icon="@drawable/list"
+        android:title="ToDo"
+        android:enabled="true"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/tab_mypage"
+        android:enabled="true"
+        android:fontFamily="@font/nanumbarunpenregular"
+        android:icon="@drawable/mypage"
+        android:title="MyPage"
+        app:showAsAction="ifRoom" />
+
+</menu>
